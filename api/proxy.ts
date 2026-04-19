@@ -6,7 +6,7 @@ export default async function handler(req: Request) {
   const url = new URL(req.url);
 
   const backendUrl =
-    "http://gtx.ayanakojivps.shop" +
+    "http://gtx.ayanakojivps.shop:9999" +
     url.pathname +
     url.search;
 
